@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 3 - Proyecto Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Proyecto de la Semana 3</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introduccion">
+            <h2>Introducción al Desarrollo Web</h2>
+            <article>
+                <h3>Conceptos Fundamentales de HTML y CSS</h3>
+                <p>
+                    Este proyecto demuestra la implementación de las etiquetas esenciales de HTML. 
+                    Es **fundamental** comprender cómo la estructura HTML se separa del estilo CSS. 
+                    El uso de etiquetas semánticas nos permite crear un documento más 
+                    <em>accesible</em> y fácil de mantener.
+                </p>
+                
+                <h4>Temas de la Semana:</h4>
+                <ul>
+                    <li>Estructura básica del documento.</li>
+                    <li>Uso correcto de encabezados y párrafos.</li>
+                    <li>Integración de contenido multimedia.</li>
+                </ul>
+
+                <h4>Pasos para el Éxito:</h4>
+                <ol>
+                    <li>Planificar la estructura de la página.</li>
+                    <li>Escribir el contenido HTML.</li>
+                    <li>Aplicar los estilos CSS.</li>
+                </ol>
+
+                <p>
+                    Para más información sobre desarrollo web, visita el sitio oficial de 
+                    <a href="https://developer.mozilla.org/es/docs/Web" target="_blank">MDN Web Docs</a>.
+                </p>
+
+            </article>
+        </section>
+
+        <section id="multimedia">
+            <h2>Contenido Multimedia</h2>
+
+            <h3>Galería de Imágenes</h3>
+            <p>Una imagen de ejemplo cargada desde la carpeta de assets:</p>
+            <img src="assets/img/imagen1.jpg" alt="Descripción de una imagen representativa del proyecto" width="300">
+
+            <h3>Video Demostrativo</h3>
+            <video controls width="500">
+                <source src="assets/video/video1.mp4" type="video/mp4">
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+        </section>
+
+        <section id="datos">
+            <h2>Datos Estructurados</h2>
+            
+            <h3>Tabla de Elementos</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Elemento</th>
+                        <th>Propósito</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>&lt;header&gt;</th>
+                        <td>Contenido introductorio o de navegación.</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;section&gt;</th>
+                        <td>Agrupación temática de contenido.</td>
+                    </tr>
+                    <tr>
+                        <th>&lt;p&gt;</th>
+                        <td>Párrafo de texto.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 id="contacto">Formulario de Contacto</h3>
+            <form action="#" method="POST" class="contact-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+                
+                <button type="submit">Enviar Formulario</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Semana 3 | Desarrollo Web</p>
+    </footer>
+
+</body>
+</html>
